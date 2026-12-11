@@ -1,0 +1,12 @@
+IT 101 - Homework 3
+Student: Andy Serna
+
+GitHub repository:
+https://github.com/MHRiver/IT101-HW3
+
+Published homepage:
+https://mhriver.github.io/IT101-HW3/
+
+The website includes the personal homepage, the Q2 bad website review, and the extra credit page. The site is hosted using GitHub Pages.
+
+Note: Submit these URLs after the repository has been created and GitHub Pages deployment has completed successfully.
